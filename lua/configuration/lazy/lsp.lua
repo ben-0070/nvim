@@ -23,7 +23,7 @@ return {
     require("fidget").setup({})
     require("mason").setup()
     require("mason-lspconfig").setup({
-      ensure_installed = { "vtsls", "html", "cssls", "jsonls", "eslint", "bashls", "sqlls", "tailwindcss", },
+      ensure_installed = {"vue_ls", "vtsls", "html", "cssls", "jsonls", "eslint", "bashls", "sqlls", "tailwindcss", },
 	automatic_enable = true,
       handlers = {
         function(server_name)
